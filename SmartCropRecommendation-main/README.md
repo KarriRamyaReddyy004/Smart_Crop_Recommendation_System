@@ -1,95 +1,75 @@
 # 🌱 Smart Crop Recommendation System
 
-An intelligent Machine Learning-based crop recommendation system that helps farmers identify the most suitable crop based on soil nutrients and environmental conditions.
+### AI-Powered Crop Prediction Using Machine Learning
 
-The system analyzes Nitrogen (N), Phosphorus (P), Potassium (K), temperature, humidity, pH, and rainfall data to provide accurate crop recommendations along with crop-specific information and images.
-
----
-
-## 🚀 Features
-
-- Predicts the most suitable crop using Machine Learning
-- Provides Top-3 crop recommendations with confidence scores
-- Displays crop-specific details such as:
-  - Water requirement
-  - Growing season
-  - Crop image
-- Compares multiple ML models:
-  - Random Forest
-  - Decision Tree
-  - K-Nearest Neighbors (KNN)
-- Feature importance analysis
-- Interactive Streamlit web application
-- Model persistence using Joblib
+An intelligent crop recommendation application that helps farmers select suitable crops based on soil nutrients and environmental conditions. The system analyzes agricultural parameters and provides crop predictions along with useful crop-specific information.
 
 ---
 
-## 🛠️ Technologies Used
+## 📌 About the Project
 
-### Programming Language
-- Python
+Choosing the right crop is important for better agricultural productivity. This project uses Machine Learning algorithms to analyze soil and weather-related parameters and recommend suitable crops.
 
-### Machine Learning
-- Scikit-learn
-- Random Forest Classifier
-- Decision Tree Classifier
-- K-Nearest Neighbors (KNN)
+The application also provides the Top 3 crop recommendations with confidence scores, crop images, water requirements, and growing seasons through an interactive web interface.
 
-### Data Analysis
-- Pandas
-- NumPy
+## ✨ Key Features
 
-### Visualization
-- Matplotlib
+- 🌾 **Crop Prediction:** Recommends suitable crops based on agricultural parameters.
+- 🥇 **Top-3 Recommendations:** Displays three crop suggestions with confidence scores.
+- 🌱 **Crop Information:** Provides crop details, water requirements, and growing seasons.
+- 📊 **Model Comparison:** Compares multiple Machine Learning algorithms.
+- 📈 **Feature Importance:** Identifies important factors influencing crop predictions.
+- 🖥️ **Interactive Interface:** User-friendly application built using Streamlit.
+- 💾 **Model Saving:** Saves the trained model using Joblib.
 
-### Deployment & UI
-- Streamlit
+## 🧰 Tools & Technologies
 
-### Version Control
-- Git
-- GitHub
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Machine Learning | Scikit-learn |
+| ML Algorithms | Random Forest, Decision Tree, KNN |
+| Data Processing | Pandas, NumPy |
+| Visualization | Matplotlib |
+| Web Application | Streamlit |
+| Model Persistence | Joblib |
+| Version Control | Git, GitHub |
 
----
+## 📊 Dataset Information
 
-## 📊 Dataset
+The project uses the Crop Recommendation Dataset.
 
-The project uses the Crop Recommendation Dataset containing:
-
+**Input Features:**
 - Nitrogen (N)
 - Phosphorus (P)
 - Potassium (K)
 - Temperature
 - Humidity
-- pH
+- pH Value
 - Rainfall
 
-Target Variable:
+**Dataset Overview:**
 
-- Crop Label (22 Crop Categories)
-
-Dataset Size:
-
-- 2200 Records
-- 7 Features
-- 22 Crop Classes
-
----
+- Total Records: 2,200
+- Input Features: 7
+- Crop Categories: 22
+- Target Variable: Crop Label
 
 ## 🤖 Machine Learning Models
 
-| Model | Accuracy |
-|---------|---------|
+Three Machine Learning algorithms were evaluated:
+
+| Algorithm | Accuracy |
+|---|---:|
 | Random Forest | 99.3% |
 | Decision Tree | 98.6% |
-| KNN | 97.0% |
+| K-Nearest Neighbors | 97.0% |
 
-Random Forest achieved the highest accuracy and was selected as the final model.
-
----
+**Final Model:** Random Forest Classifier was selected based on its performance.
 
 ## 📈 Feature Importance
 
-The most influential features identified by the Random Forest model are:
+The Random Forest model identifies the following influential features:
 
 1. Rainfall
 2. Humidity
@@ -99,104 +79,92 @@ The most influential features identified by the Random Forest model are:
 6. Temperature
 7. pH
 
----
+## 🌿 Sample Prediction
 
-## 🏆 Sample Output
+**Example Crop Recommendations:**
 
-Top Crop Recommendations:
+| Rank | Crop | Confidence |
+|---|---|---:|
+| 1 | Muskmelon | 100% |
+| 2 | Apple | 0% |
+| 3 | Blackgram | 0% |
 
-1. MUSKMELON – 100%
-2. APPLE – 0%
-3. BLACKGRAM – 0%
-
-Crop Details:
-
-- Water Need: Medium
-- Season: Summer
-
----
+**Crop Information:**
+- Water Requirement: Medium
+- Growing Season: Summer
 
 ## 📂 Project Structure
 
 ```text
-SmartCropProject/
+Smart_Crop_Recommendation_System/
 │
-├── app.py
-├── train_model.py
-├── crop_info.py
-├── model.pkl
-├── Crop_recommendation.csv
+├── .streamlit/
+│   └── config.toml
 │
 ├── images/
-│   ├── rice.jpeg
-│   ├── muskmelon.jpeg
-│   ├── maize.jpeg
-│   └── ...
 │
+├── app.py
+├── crop_info.py
+├── train_model.py
+├── Crop_recommendation.csv
+├── model.pkl
+├── requirements.txt
 ├── README.md
-└── requirements.txt
+└── .gitignore
 ```
 
----
+## ⚙️ Installation & Setup
 
-## ⚙️ Installation
-
-Clone the repository:
+**1. Clone the repository**
 
 ```bash
-git clone https://github.com/Hansika-Kommina/SmartCropProject.git
+git clone https://github.com/KarriRamyaReddyy004/Smart_Crop_Recommendation_System.git
 ```
 
-Move into the project directory:
+**2. Navigate to the project directory**
 
 ```bash
-cd SmartCropProject
+cd Smart_Crop_Recommendation_System
 ```
 
-Install dependencies:
+**3. Install the required dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
----
-
-## ▶️ Run the Application
-
-Start the Streamlit application:
+**4. Run the application**
 
 ```bash
 python -m streamlit run app.py
 ```
 
-The application will open automatically in your browser.
+The application will open in your web browser.
 
----
-
-## 🎯 Future Enhancements
+## 🚀 Future Improvements
 
 - Fertilizer recommendation system
 - Soil health analysis
 - Weather API integration
-- Disease prediction for crops
+- Crop disease prediction
 - Deployment on Streamlit Cloud
 - Mobile-friendly interface
 
----
+## 📌 Project Results
+
+- Achieved 99.3% accuracy with the Random Forest model.
+- Implemented Top-3 crop recommendations.
+- Developed an interactive crop prediction application.
+- Integrated crop-specific information and images.
+- Saved the trained model using Joblib.
 
 ## 👩‍💻 Author
 
-**Kommina Hansika**
+**Karri Ramya Reddy**
 
-- LinkedIn: https://www.linkedin.com/in/hansika-kommina-a5b203330/
-- GitHub: https://github.com/Hansika-Kommina
+- GitHub: [KarriRamyaReddyy004](https://github.com/KarriRamyaReddyy004)
+- LinkedIn: [Ramya Reddy Karri](https://www.linkedin.com/in/ramya-reddy-karri-1a95a4328)
 
 ---
 
-## ⭐ Results
-
-- Achieved 99.3% prediction accuracy
-- Generated Top-3 crop recommendations
-- Built an interactive farmer-friendly interface
-- Integrated crop information and image display
-- Successfully saved and deployed trained model using Joblib and Streamlit
+⭐ If you find this project useful, consider giving it a star!
